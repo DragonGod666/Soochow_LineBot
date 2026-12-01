@@ -1,0 +1,170 @@
+[
+  {
+    "weekday": "一",
+    "periods": [
+      3,
+      4
+    ],
+    "name": "國文",
+    "room": "H211",
+    "week_type": "每週",
+    "start_time": "10:10",
+    "end_time": "12:00"
+  },
+  {
+    "weekday": "二",
+    "periods": [
+      7,
+      8
+    ],
+    "name": "微積分（一）",
+    "room": "H211",
+    "week_type": "每週",
+    "start_time": "15:10",
+    "end_time": "17:00"
+  },
+  {
+    "weekday": "三",
+    "periods": [
+      3,
+      4
+    ],
+    "name": "計算機概論",
+    "room": "H304",
+    "week_type": "每週",
+    "start_time": "10:10",
+    "end_time": "12:00"
+  },
+  {
+    "weekday": "三",
+    "periods": [
+      5,
+      6
+    ],
+    "name": "計算機概論",
+    "room": "H108",
+    "week_type": "單週",
+    "start_time": "13:10",
+    "end_time": "15:00"
+  },
+  {
+    "weekday": "三",
+    "periods": [
+      5,
+      6
+    ],
+    "name": "計算機概論輔導",
+    "room": "H108",
+    "week_type": "雙週",
+    "start_time": "13:10",
+    "end_time": "15:00"
+  },
+  {
+    "weekday": "三",
+    "periods": [
+      7,
+      8
+    ],
+    "name": "微積分（一）輔導",
+    "room": "H110",
+    "week_type": "單週",
+    "start_time": "15:10",
+    "end_time": "17:00"
+  },
+  {
+    "weekday": "三",
+    "periods": [
+      7,
+      8
+    ],
+    "name": "微積分（一）",
+    "room": "H110",
+    "week_type": "雙週",
+    "start_time": "15:10",
+    "end_time": "17:00"
+  },
+  {
+    "weekday": "四",
+    "periods": [
+      3,
+      4
+    ],
+    "name": "線性代數",
+    "room": "B707",
+    "week_type": "每週",
+    "start_time": "10:10",
+    "end_time": "12:00"
+  },
+  {
+    "weekday": "四",
+    "periods": [
+      7,
+      8
+    ],
+    "name": "程式設計（一）",
+    "room": "B608",
+    "week_type": "每週",
+    "start_time": "15:10",
+    "end_time": "17:00"
+  },
+  {
+    "weekday": "五",
+    "periods": [
+      3,
+      4
+    ],
+    "name": "巨量資料概論",
+    "room": "H203",
+    "week_type": "每週",
+    "start_time": "10:10",
+    "end_time": "12:00"
+  },
+  {
+    "weekday": "五",
+    "periods": [
+      5,
+      6
+    ],
+    "name": "線性代數",
+    "room": "B707",
+    "week_type": "單週",
+    "start_time": "13:10",
+    "end_time": "15:00"
+  },
+  {
+    "weekday": "五",
+    "periods": [
+      5,
+      6
+    ],
+    "name": "巨量資料概論",
+    "room": "H108",
+    "week_type": "雙週",
+    "start_time": "13:10",
+    "end_time": "15:00"
+  },
+  {
+    "weekday": "五",
+    "periods": [
+      7,
+      8
+    ],
+    "name": "程式設計（一）",
+    "room": "B608",
+    "week_type": "單週",
+    "start_time": "15:10",
+    "end_time": "17:00"
+  },
+  {
+    "weekday": "五",
+    "periods": [
+      7,
+      8
+    ],
+    "name": "程式設計（一）輔導",
+    "room": "B608",
+    "week_type": "雙週",
+    "start_time": "15:10",
+    "end_time": "17:00"
+  }
+]
