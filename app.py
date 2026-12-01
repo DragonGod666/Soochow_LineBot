@@ -51,7 +51,7 @@ def handle_message(event):
     try:
         # 1. 飲食模組（優先判斷複合詞如「外雙溪美食」）
         food_keywords = ("午餐", "晚餐", "早餐", "吃", "美食", "餐廳", "推薦", "日式", "中式", "速食", "火鍋", "麵食", "拉麵", "丼飯", "小吃", "咖啡", "士林")
-        bus_keywords = ("公車", "外雙溪", "城中", "站牌")
+        bus_keywords = ("公車", "交通", "外雙溪", "城中", "站牌")
         schedule_keywords = ("課表", "單週", "雙週", "上課")
 
         if any(k in user_msg for k in food_keywords):
