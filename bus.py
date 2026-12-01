@@ -19,6 +19,7 @@ _LAST_REQ_TIME = 0.0
 
 CAMPUS_STOPS = {
     "外雙溪": [
+        {"name": "東吳大學", "lat": 25.094566, "lon": 121.545748},
         {"name": "東吳大學(錢穆故居)", "lat": 25.097411, "lon": 121.541307},
         {"name": "外雙溪(故宮)", "lat": 25.096654, "lon": 121.547283},
         {"name": "外雙溪(至善)", "lat": 25.098297, "lon": 121.547109},
@@ -42,11 +43,11 @@ def bus_quick_reply() -> QuickReply:
 
 def stop_select_quick_reply() -> QuickReply:
     stops = [
+        "東吳大學",
         "東吳大學(錢穆故居)",
         "外雙溪(故宮)",
         "外雙溪(至善)",
         "東吳大學城中校區",
-        "捷運小南門站",
     ]
     return QuickReply(items=[
         QuickReplyItem(action=MessageAction(label=f"🚏 {s}", text=f"查:{s}"))
@@ -156,7 +157,11 @@ def _format_stops_report(title: str, stop_names: list[str]) -> str:
 
     lines = [title]
     for s_name in stop_names:
-        lines.append(f"\n📍 {s_name}")
+        if s_name == "東吳大學":
+            lines.append("\n📍 東吳大學（校內站）")
+        else:
+            lines.append(f"\n📍 {s_name}")
+
         records = grouped.get(s_name) or []
         if not records:
             lines.append("  （目前無即時班次資料）")
